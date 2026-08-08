@@ -1,0 +1,10 @@
+*.blend
+*.npz
+__pycache__/
+*.mask.png
+*.skeleton.png
+input/
+output/
+examples/
+__pycache__/
+线稿转3D.exe
